@@ -1,0 +1,54 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0C2340; }
+  a { color: #95EAFF; text-decoration: none; }
+  a:hover { color: #ffffff; }
+  @keyframes chargeRise {
+    0%   { transform: translateY(0px); }
+    70%  { transform: translateY(-101px); }
+    100% { transform: translateY(-101px); }
+  }
+  @keyframes cellFill {
+    0%   { transform: scaleX(0.08); }
+    70%  { transform: scaleX(1); }
+    100% { transform: scaleX(1); }
+  }
+  @keyframes softPulse {
+    0%, 100% { opacity: 0.45; }
+    50%      { opacity: 1; }
+  }
+  @keyframes loadRise {
+    0%   { transform: translateY(0px); }
+    72%, 100% { transform: translateY(-101px); }
+  }
+  @keyframes loadGlow {
+    0%, 60% { opacity: 0; transform: scale(0.9); }
+    78%     { opacity: 0.5; transform: scale(1.06); }
+    100%    { opacity: 0.2; transform: scale(1); }
+  }
+  @keyframes loadFlicker {
+    0%, 70%  { opacity: 0; }
+    72%      { opacity: 1; }
+    74%      { opacity: 0.06; }
+    76%      { opacity: 0.9; }
+    78%      { opacity: 0.15; }
+    80%      { opacity: 1; }
+    82%      { opacity: 0.35; }
+    84%,100% { opacity: 0; }
+  }
+  @keyframes loadLit {
+    0%, 83% { opacity: 0; }
+    86%,100% { opacity: 1; }
+  }
+  @keyframes loadWake {
+    0%, 71% { transform: scale(1); }
+    74%     { transform: scale(1.035); }
+    82%,100%{ transform: scale(1); }
+  }
+  @keyframes loadCurtain {
+    0%, 88% { opacity: 1; }
+    100%    { opacity: 0; }
+  }
+
+*, *::before, *::after { box-sizing: border-box; }
+nav::-webkit-scrollbar { display: none; }
+input::placeholder, textarea::placeholder { color: #5E7C99; }
+input:focus, textarea:focus { border-color: #95EAFF !important; }
